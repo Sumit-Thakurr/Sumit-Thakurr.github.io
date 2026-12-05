@@ -1,0 +1,181 @@
+@import url('https://googleapis.com');
+
+:root {
+    --paper: #f5ecd7;
+    --ink: #3b2a1a;
+    --burgundy: #6b1e24;
+    --gold: #b8860b;
+}
+
+body {
+    font-family: 'Lora', Georgia, serif;
+    margin: 0;
+    color: var(--ink);
+    line-height: 1.7;
+    background-color: var(--paper);
+    background-image: radial-gradient(circle at 1px 1px, rgba(59, 42, 26, 0.08) 1px, transparent 0);
+    background-size: 18px 18px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1.2rem 2rem;
+    background-color: var(--burgundy);
+    background-image: repeating-linear-gradient(45deg, rgba(184, 134, 11, 0.15) 0 6px, transparent 6px 14px);
+    border-bottom: 4px double var(--gold);
+    color: var(--paper);
+}
+
+.logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2rem;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: var(--paper);
+    margin-left: 1.2rem;
+    text-decoration: none;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.05rem;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+}
+
+nav a:hover {
+    border-bottom-color: var(--gold);
+}
+
+main {
+    max-width: 800px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem 4rem;
+}
+
+h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--burgundy);
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 0.3rem;
+}
+
+a {
+    color: var(--burgundy);
+}
+
+ul {
+    padding-left: 1.2rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    border: 3px double var(--gold);
+    background-color: rgba(255, 255, 255, 0.35);
+    background-image: repeating-linear-gradient(90deg, transparent 0 22px, rgba(184, 134, 11, 0.08) 22px 23px);
+}
+
+.hero h2 {
+    font-size: 2.6rem;
+    border: none;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.6rem;
+    background-color: var(--burgundy);
+    color: var(--paper);
+    text-decoration: none;
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: 1px;
+    border: 2px solid var(--gold);
+    box-shadow: 3px 3px 0 var(--gold);
+}
+
+.button:hover {
+    background-color: var(--ink);
+}
+
+.card {
+    background-color: #fffaf0;
+    padding: 1.2rem 1.6rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid var(--gold);
+    outline: 1px solid var(--gold);
+    outline-offset: 4px;
+}
+
+.card a {
+    color: var(--burgundy);
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    background-color: var(--ink);
+    color: var(--paper);
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+/* WhatsApp and Instagram icons in the top navbar after Projects */
+.float-social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-left: 1.5rem;
+}
+
+.float-social a {
+    width: 34px;
+    height: 34px;
+    margin-left: 0;
+    border-radius: 50%;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+/* Official WhatsApp Green */
+.float-social a[href*="wa.me"],
+.float-social a[href*="whatsapp.com"] {
+    background-color: #25D366;
+}
+
+/* Official Instagram Gradient */
+.float-social a[href*="instagram.com"] {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.float-social a:hover {
+    transform: scale(1.1);
+}
+
+.float-social i {
+    font-size: 18px;
+}

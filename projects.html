@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Sumit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .demo-box {
+            background: #fffdf9;
+            border: 1px solid #d4af37;
+            border-radius: 6px;
+            padding: 16px;
+            margin-top: 12px;
+        }
+        .demo-controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+        .demo-controls input {
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            flex: 1;
+            min-width: 150px;
+        }
+        .demo-btn {
+            background-color: #6b2424;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .demo-btn:hover {
+            background-color: #4e1818;
+        }
+        .audit-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            margin-top: 10px;
+        }
+        .audit-table th, .audit-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        .audit-table th {
+            background-color: #6b2424;
+            color: #fff;
+        }
+        .badge-alcoa {
+            display: inline-block;
+            background: #f3e8d2;
+            color: #6b2424;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="logo">Sumit</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <div class="float-social">
+                <a href="https://wa.me/917807155775" target="_blank" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/imamsumitthakur" target="_blank" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Projects &amp; Compliance Demos</h2>
+            <p>Explore my Pharma-IT compliance prototypes, ERP operations workflows, and web applications. View source code on <a href="https://github.com/Sumit-Thakurr" target="_blank">my GitHub profile</a>.</p>
+
+            <!-- Project 1: Interactive 21 CFR Part 11 LIMS Demo -->
+            <div class="card">
+                <span class="badge-alcoa">Live Pharma-IT Demo • US FDA 21 CFR Part 11</span>
+                <h3>LIMS Batch Quality &amp; Audit Trail Simulator</h3>
+                <p>Interactive prototype demonstrating <strong>ALCOA+ Data Integrity</strong> rules for pharmaceutical Quality Control (QC) labs. Every record entry or modification requires user attribution, timestamping, and a mandatory reason for change—preventing silent data tampering.</p>
+                <p><strong>Tools &amp; Standards:</strong> JavaScript, HTML/CSS, US FDA 21 CFR Part 11, GAMP 5, ALCOA+</p>
+
+                <div class="demo-box">
+                    <strong>Try Live Demo (Log a Lab QC Test Result):</strong>
+                    <div class="demo-controls" style="margin-top: 8px;">
+                        <input type="text" id="batchId" placeholder="Batch ID (e.g., B-104)" value="B-104">
+                        <input type="text" id="phValue" placeholder="pH Result (e.g., 7.20)" value="7.20">
+                        <input type="text" id="changeReason" placeholder="Reason for Entry / Change (Required)">
+                        <button class="demo-btn" onclick="logAuditEntry()">Sign &amp; Save Record</button>
+                    </div>
+                    <table class="audit-table">
+                        <thead>
+                            <tr>
+                                <th>Timestamp (IST)</th>
+                                <th>User ID</th>
+                                <th>Batch ID</th>
+                                <th>Recorded pH</th>
+                                <th>Reason / E-Signature Note</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditBody">
+                            <tr>
+                                <td>2026-12-05 10:15:00</td>
+                                <td>S.THAKUR (QC-IT)</td>
+                                <td>B-103</td>
+                                <td>7.15</td>
+                                <td>Initial HPLC calibration verification</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Project 2: ERP & Store Inventory Operations -->
+            <div class="card">
+                <span class="badge-alcoa">Enterprise Operations • Oracle ERP &amp; Excel</span>
+                <h3>ERP Material Planning &amp; Inventory Reconciliation Workflow</h3>
+                <p>Designed and executed daily data extraction, Work Order (WO) / Purchase Order (PO) tracking, and stock reconciliation workflows across manufacturing and site operations (Timex Group India Ltd. &amp; ANS Constructions). Built structured Excel audit trackers to eliminate stock discrepancies and vendor delays.</p>
+                <p><strong>Tools:</strong> Oracle ERP, Advanced MS Excel (VLOOKUP, Pivot Tables), Vendor &amp; Inventory MIS</p>
+            </div>
+
+            <!-- Project 3: HP LEET Mock Test Engine -->
+            <div class="card">
+                <h3>HP LEET Computer-Based Assessment Engine (100 Qs)</h3>
+                <p>Full-featured online examination simulator with a live 120-minute countdown timer, section-wise question navigation (Maths, Chemistry, Physics, GK), automated negative marking (+4 / −1), and instant score analytics.</p>
+                <p><strong>Tools:</strong> JavaScript, HTML5, CSS3</p>
+                <a href="https://sumit-thakurr.github.io/HP-Leet-Mock-Test/" target="_blank">Launch Live App &rarr;</a>
+            </div>
+
+            <!-- Project 4: Findit Web Prototype -->
+            <div class="card">
+                <h3>Findit — Multi-Service Booking UI Prototype</h3>
+                <p>Responsive web application interface for accommodation, local transit, and hotel discovery featuring multi-tab search filtering and clean card layouts.</p>
+                <p><strong>Tools:</strong> HTML, CSS, Python, Flask</p>
+                <a href="https://sumit-thakurr.github.io/findit/" target="_blank">Launch Live App &rarr;</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sumit. Kangra, Himachal Pradesh, India.</p>
+        <p>Email: <a href="mailto:sumitthakur014@gmail.com">sumitthakur014@gmail.com</a></p>
+    </footer>
+
+    <script>
+        function logAuditEntry() {
+            const batch = document.getElementById('batchId').value.trim();
+            const ph = document.getElementById('phValue').value.trim();
+            const reason = document.getElementById('changeReason').value.trim();
+
+            if (!batch || !ph || !reason) {
+                alert('21 CFR Part 11 Compliance Rule: Batch ID, Result, and Reason for Entry/Change are mandatory before signing!');
+                return;
+            }
+
+            const now = new Date().toLocaleString('en-IN', { hour12: false });
+            const tbody = document.getElementById('auditBody');
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${now}</td>
+                <td>S.THAKUR (Verified)</td>
+                <td>${batch}</td>
+                <td>${ph}</td>
+                <td>${reason}</td>
+            `;
+            tbody.prepend(row);
+            document.getElementById('changeReason').value = '';
+        }
+    </script>
+</body>
+</html>
